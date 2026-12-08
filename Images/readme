@@ -1,1 +1,7 @@
+# Project Diagrams
 
+- [Telecom architecture](telecom_architeture.png)
+- [Telecom pipeline](telecom_pipeline.png)
+- [Telecom workflow](telecom_workflow.png)
+
+These diagrams illustrate the project architecture and processing flow. The root [README](../README.md) embeds them in the project overview.
