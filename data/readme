@@ -1,1 +1,14 @@
+# Source Data
 
+This folder contains the four CSV source datasets used by the Telecom Churn Analytics pipeline.
+
+| File | Domain |
+|---|---|
+| `subscribers.csv` | Subscriber profiles and churn attributes |
+| `plans.csv` | Plan catalog and pricing/allowance attributes |
+| `usage.csv` | Monthly subscriber usage and billing |
+| `tickets.csv` | Customer support interactions and resolution |
+
+The files are ingested by the Bronze Auto Loader script. See the [data dictionary](../docs/data_dictionary.md) and [data quality rules](../docs/data_quality_rules.md) for field descriptions and validation details.
+
+Data is for portfolio/demo analytics; treat it as sample data and do not use it as real customer information.
