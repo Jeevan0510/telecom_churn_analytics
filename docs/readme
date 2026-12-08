@@ -1,1 +1,8 @@
+# Project Documentation
 
+- [Project overview and setup](../README.md)
+- [Data dictionary](data_dictionary.md)
+- [Data quality rules](data_quality_rules.md)
+- [Full project documentation (PDF)](Telecom_Subscriber_Churn_Project_Documentation.docx.pdf)
+
+The documentation describes the current repository implementation. Update it alongside pipeline code when schemas, rules, or output views change.
